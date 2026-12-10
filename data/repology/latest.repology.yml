@@ -1,16 +1,71 @@
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: tsung
   binnames:
     - tsung
   visiblename: tsung
-  version: 1.4.2
-  origversion: 1.4.2-1.1
+  version: 1.8.0
+  origversion: 1.8.0-0.2
+  status: newest
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - net
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-3.1
   status: outdated
   maintainers:
     - mouzannar@gmail.com
   categories:
-    - universe/net
+    - net
+- repo: raspbian_stable
+  subrepo: main
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-3.1
+  status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - net
+- repo: raspbian_testing
+  subrepo: main
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-0.2
+  status: newest
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - net
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: outdated
+  summary: A distributed multi-protocol load testing tool
+  maintainers:
+    - a.proklov@rosalinux.ru
+  licenses:
+    - GPLv2
+  categories:
+    - Development/Other
 - repo: alpine_edge
   subrepo: testing
   srcname: tsung
@@ -101,19 +156,6 @@
     - mouzannar@gmail.com
   categories:
     - net
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.2
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
 - repo: epel_7
   srcname: tsung
   visiblename: tsung
@@ -130,36 +172,6 @@
   visiblename: tsung
   version: 1.8.0
   origversion: 1.8.0-3.el8
-  status: newest
-  summary: A distributed multi-protocol load testing tool
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: tsung
-  binnames:
-    - tsung
-    - tsung-doc
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-2.fc39
-  status: newest
-  summary: A distributed multi-protocol load testing tool
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: tsung
-  binnames:
-    - tsung
-    - tsung-doc
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-3.fc39
   status: newest
   summary: A distributed multi-protocol load testing tool
   licenses:
@@ -418,6 +430,17 @@
     - urban.skudnik@gmail.com
   licenses:
     - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: null
+  status: newest
+  summary: High-performance benchmark framework for various protocols including HTTP, XMPP, LDAP, etc
+  maintainers:
+    - urban.skudnik@gmail.com
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_unstable
   srcname: tsung
   visiblename: tsung
@@ -484,61 +507,6 @@
     - mouzannar@gmail.com
   categories:
     - net
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-3.1
-  status: outdated
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
-- repo: raspbian_stable
-  subrepo: main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-3.1
-  status: outdated
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
-- repo: raspbian_testing
-  subrepo: main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.2
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-1
-  status: outdated
-  summary: A distributed multi-protocol load testing tool
-  maintainers:
-    - a.proklov@rosalinux.ru
-  licenses:
-    - GPLv2
-  categories:
-    - Development/Other
 - repo: rosa_13
   subrepo: contrib/release
   srcname: tsung
@@ -555,6 +523,19 @@
     - GPLv2
   categories:
     - Development/Other
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.4.2
+  origversion: 1.4.2-1.1
+  status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
 - repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: tsung
