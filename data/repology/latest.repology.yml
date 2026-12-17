@@ -1,43 +1,4 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.2
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-3.1
-  status: outdated
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
-- repo: raspbian_stable
-  subrepo: main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-3.1
-  status: outdated
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
-- repo: raspbian_testing
+- repo: kali_rolling
   subrepo: main
   srcname: tsung
   binnames:
@@ -50,22 +11,6 @@
     - mouzannar@gmail.com
   categories:
     - net
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-1
-  status: outdated
-  summary: A distributed multi-protocol load testing tool
-  maintainers:
-    - a.proklov@rosalinux.ru
-  licenses:
-    - GPLv2
-  categories:
-    - Development/Other
 - repo: alpine_edge
   subrepo: testing
   srcname: tsung
@@ -152,6 +97,19 @@
   version: 1.7.0
   origversion: 1.7.0-3.1
   status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - net
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-0.2
+  status: newest
   maintainers:
     - mouzannar@gmail.com
   categories:
@@ -322,19 +280,6 @@
   origversion: null
   status: rolling
   summary: Load testing for HTTP, PostgreSQL, Jabber, and others
-- repo: kali_rolling
-  subrepo: main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.2
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
 - repo: liguros_stable
   srcname: net-analyzer/tsung
   visiblename: net-analyzer/tsung
@@ -461,7 +406,7 @@
     - tsung-debugsource
   visiblename: tsung
   version: 1.8.0
-  origversion: 1.8.0-2.5
+  origversion: 1.8.0-2.6
   status: newest
   summary: A distributed multi-protocol load testing tool
   licenses:
@@ -507,6 +452,61 @@
     - mouzannar@gmail.com
   categories:
     - net
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-3.1
+  status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - net
+- repo: raspbian_stable
+  subrepo: main
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-3.1
+  status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - net
+- repo: raspbian_testing
+  subrepo: main
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-0.2
+  status: newest
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - net
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: outdated
+  summary: A distributed multi-protocol load testing tool
+  maintainers:
+    - a.proklov@rosalinux.ru
+  licenses:
+    - GPLv2
+  categories:
+    - Development/Other
 - repo: rosa_13
   subrepo: contrib/release
   srcname: tsung
