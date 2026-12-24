@@ -1,5 +1,56 @@
-- repo: kali_rolling
-  subrepo: main
+- repo: vaur
+  srcname: tsung
+  binname: tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-1
+  status: newest
+  summary: Erlang-based open-source multi-protocol distributed load testing tool
+  maintainers:
+    - slact@aur
+  licenses:
+    - GPL
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-3.1
+  status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-3.1
+  status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-0.1
+  status: newest
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
   srcname: tsung
   binnames:
     - tsung
@@ -10,7 +61,20 @@
   maintainers:
     - mouzannar@gmail.com
   categories:
-    - net
+    - universe/net
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-0.2
+  status: newest
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
 - repo: alpine_edge
   subrepo: testing
   srcname: tsung
@@ -280,6 +344,19 @@
   origversion: null
   status: rolling
   summary: Load testing for HTTP, PostgreSQL, Jabber, and others
+- repo: kali_rolling
+  subrepo: main
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-0.2
+  status: newest
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - net
 - repo: liguros_stable
   srcname: net-analyzer/tsung
   visiblename: net-analyzer/tsung
@@ -601,77 +678,3 @@
     - mouzannar@gmail.com
   categories:
     - universe/net
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-3.1
-  status: outdated
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-3.1
-  status: outdated
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.1
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.2
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.2
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - universe/net
-- repo: wikidata
-  srcname: Q4051849
-  visiblename: Tsung
-  version: 1.8.0
-  origversion: null
-  status: newest
-  summary: stress testing software
-  licenses:
-    - GNU General Public License, version 2.0
