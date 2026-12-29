@@ -1,56 +1,5 @@
-- repo: vaur
-  srcname: tsung
-  binname: tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-1
-  status: newest
-  summary: Erlang-based open-source multi-protocol distributed load testing tool
-  maintainers:
-    - slact@aur
-  licenses:
-    - GPL
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-3.1
-  status: outdated
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-3.1
-  status: outdated
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.1
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
+- repo: raspbian_testing
+  subrepo: main
   srcname: tsung
   binnames:
     - tsung
@@ -61,20 +10,7 @@
   maintainers:
     - mouzannar@gmail.com
   categories:
-    - universe/net
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.2
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - universe/net
+    - net
 - repo: alpine_edge
   subrepo: testing
   srcname: tsung
@@ -245,6 +181,19 @@
     - GPL-2.0-only
   categories:
     - Unspecified
+- repo: raspbian_stable
+  subrepo: main
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-3.1
+  status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - net
 - repo: fedora_43
   subrepo: release
   srcname: tsung
@@ -542,32 +491,6 @@
     - mouzannar@gmail.com
   categories:
     - net
-- repo: raspbian_stable
-  subrepo: main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.7.0
-  origversion: 1.7.0-3.1
-  status: outdated
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
-- repo: raspbian_testing
-  subrepo: main
-  srcname: tsung
-  binnames:
-    - tsung
-  visiblename: tsung
-  version: 1.8.0
-  origversion: 1.8.0-0.2
-  status: newest
-  maintainers:
-    - mouzannar@gmail.com
-  categories:
-    - net
 - repo: rosa_2019_1
   subrepo: contrib/release
   srcname: tsung
@@ -678,3 +601,80 @@
     - mouzannar@gmail.com
   categories:
     - universe/net
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-3.1
+  status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.7.0
+  origversion: 1.7.0-3.1
+  status: outdated
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-0.1
+  status: newest
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-0.2
+  status: newest
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: tsung
+  binnames:
+    - tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-0.2
+  status: newest
+  maintainers:
+    - mouzannar@gmail.com
+  categories:
+    - universe/net
+- repo: vaur
+  srcname: tsung
+  binname: tsung
+  visiblename: tsung
+  version: 1.8.0
+  origversion: 1.8.0-1
+  status: newest
+  summary: Erlang-based open-source multi-protocol distributed load testing tool
+  maintainers:
+    - slact@aur
+  licenses:
+    - GPL
